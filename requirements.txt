@@ -1,0 +1,10 @@
+pandas~=2.3.2
+numpy~=2.3.3
+langchain-community~=0.3.29
+langchain-text-splitters~=0.3.11
+langchain-openai~=0.3.33
+
+
+torch~=2.8.0
+transformers~=4.56.1
+sentence-transformers~=5.1.0
