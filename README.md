@@ -1,2 +1,1 @@
-I used LLM and NLP to make a game recommender
-with the help of langchain and huggingface for embedding , pandas for data preprocessing, transformer and torch later for classifications
+I used LLM and NLP to make a game recommender with the help of langchain and huggingface for embedding , pandas for data preprocessing, transformer and torch later for classifications, A system that recommend games based on the users giving sentence and classify games rating based on the users review of the games
